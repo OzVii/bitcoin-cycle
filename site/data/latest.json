@@ -1,50 +1,50 @@
 {
- "generated_at": "2026-12-06T23:28:29Z",
- "data_as_of": "2026-12-06T00:00:00Z",
+ "generated_at": "2026-12-07T17:11:39Z",
+ "data_as_of": "2026-12-07T00:00:00Z",
  "stale_hours": 48,
  "sources": {
   "coinmetrics": {
    "ok": true,
-   "last_success": "2026-12-06T23:28:27Z",
-   "last_date": "2026-12-05",
+   "last_success": "2026-12-07T17:11:36Z",
+   "last_date": "2026-12-06",
    "error": null
   },
   "ohlc_daily": {
    "ok": true,
-   "last_success": "2026-12-06T23:28:27Z",
-   "last_date": "2026-12-06",
+   "last_success": "2026-12-07T17:11:36Z",
+   "last_date": "2026-12-07",
    "error": null
   },
   "fng": {
    "ok": true,
-   "last_success": "2026-12-06T23:28:27Z",
-   "last_date": "2026-12-06",
+   "last_success": "2026-12-07T17:11:36Z",
+   "last_date": "2026-12-07",
    "error": null
   },
   "m2": {
    "ok": true,
-   "last_success": "2026-12-06T23:28:27Z",
+   "last_success": "2026-12-07T17:11:36Z",
    "last_date": "2026-10-01",
    "error": null
   },
   "dollar": {
    "ok": true,
-   "last_success": "2026-12-06T23:28:27Z",
+   "last_success": "2026-12-07T17:11:36Z",
    "last_date": "2026-11-27",
    "error": null
   }
  },
  "price_now": {
-  "price": 46358.2,
-  "date": "2026-12-06",
+  "price": 47454.88,
+  "date": "2026-12-07",
   "source": "Bitstamp"
  },
  "signal": {
-  "week_start": "2026-11-23",
-  "week_end": "2026-11-29",
-  "close_date": "2026-11-29",
-  "close": 59675.0793783752,
-  "total": 19.774799748880763,
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "close_date": "2026-12-06",
+  "close": 46334.5799772297,
+  "total": 28.5634617400877,
   "phase": 1,
   "phase_name": "Bottom / accumulation",
   "phase_candidate": 1,
@@ -52,39 +52,39 @@
    {
     "key": "valuation",
     "name": "Valuation & cycle",
-    "score": 76.45497331336826,
+    "score": 83.69881132435987,
     "weight": 0.4,
     "nominal_weight": 0.4,
     "components": {
-     "mvrv_z": 90.73632139451172,
+     "mvrv_z": 100.0,
      "wma200": 100.0,
-     "puell": 33.868149185211905,
+     "puell": 45.66270441453288,
      "pi_cycle": 0.0
     },
-    "text": "Price is 0.87× the 200-week average. At previous cycle tops the multiple was 2.3–15.7 (2017, 2021, 2025) and at bottoms 0.66–1.00 (2015, 2018, 2022). MVRV Z-score is 0.23; at tops it has been 2.3–7.7 (2013, 2017, 2021, 2025). Cycles have weakened, so sell thresholds are scaled to the previous halving period's peaks; the −60 point mark is now at MVRV Z 3.55 (previous period peak 5.9). Puell Multiple is 0.72. Pi Cycle: the 111-day average would have to rise 95% to trigger the top signal. Valuation is historically low. Layer score +76 favours buying; at 40% weight it adds +31 to the total score. 953 days have passed since the last halving. In earlier cycles the top came 371–546 days after the halving and the bottom 777–912 days after. In time, we are in or past the window of earlier cycle bottoms.",
+    "text": "Price is 0.68× the 200-week average. At previous cycle tops the multiple was 2.3–15.7 (2017, 2021, 2025) and at bottoms 0.66–1.00 (2015, 2018, 2022). MVRV Z-score is -0.19; at tops it has been 2.3–7.7 (2013, 2017, 2021, 2025). Cycles have weakened, so sell thresholds are scaled to the previous halving period's peaks; the −60 point mark is now at MVRV Z 3.55 (previous period peak 5.9). Puell Multiple is 0.62. Pi Cycle: the 111-day average would have to rise 95% to trigger the top signal. Valuation is historically low. Layer score +84 favours buying; at 40% weight it adds +33 to the total score. 960 days have passed since the last halving. In earlier cycles the top came 371–546 days after the halving and the bottom 777–912 days after. In time, we are in or past the window of earlier cycle bottoms.",
     "metrics": [
      {
       "key": "wma200",
       "label": "Price / 200W SMA",
-      "value": "0.87×",
+      "value": "0.68×",
       "info": "wma200"
      },
      {
       "key": "mvrv_z",
       "label": "MVRV Z-score",
-      "value": "0.23",
+      "value": "-0.19",
       "info": "mvrv_z"
      },
      {
       "key": "realized_price",
       "label": "Realized price",
-      "value": "$52,965",
+      "value": "$51,760",
       "info": "realized_price"
      },
      {
       "key": "puell",
       "label": "Puell Multiple",
-      "value": "0.72",
+      "value": "0.62",
       "info": "puell"
      },
      {
@@ -96,7 +96,7 @@
      {
       "key": "halving",
       "label": "Days since halving",
-      "value": "953 days",
+      "value": "960 days",
       "info": "halving"
      },
      {
@@ -110,37 +110,37 @@
    {
     "key": "trend",
     "name": "Trend",
-    "score": -80.01075082410652,
+    "score": -86.4948124987602,
     "weight": 0.25,
     "nominal_weight": 0.25,
     "components": {
      "band": -60,
-     "slope": -20.010750824106527
+     "slope": -26.4948124987602
     },
-    "text": "The weekly close ($59,675) has been below the bull market support band ($72,871–$73,513) for 3 consecutive weeks. The downtrend is confirmed. The 50-week SMA ($73,832) is falling (−2.5% over 4 weeks). Layer score −80 favours selling; at 25% weight it adds −20 to the total score.",
+    "text": "The weekly close ($46,335) has been below the bull market support band ($70,459–$72,597) for 4 consecutive weeks. The downtrend is confirmed. The 50-week SMA ($72,988) is falling (−3.3% over 4 weeks). Layer score −86 favours selling; at 25% weight it adds −22 to the total score.",
     "metrics": [
      {
       "key": "support_band",
       "label": "Support band",
-      "value": "$72,871–$73,513",
+      "value": "$70,459–$72,597",
       "info": "support_band"
      },
      {
       "key": "support_band",
       "label": "Weekly close vs band",
-      "value": "below (3 wk)",
+      "value": "below (4 wk)",
       "info": "support_band"
      },
      {
       "key": "sma50w",
       "label": "50W SMA",
-      "value": "$73,832",
+      "value": "$72,988",
       "info": "sma50w"
      },
      {
       "key": "sma50w",
       "label": "50W SMA slope (4 wk)",
-      "value": "−2.5%",
+      "value": "−3.3%",
       "info": "sma50w"
      }
     ]
@@ -148,32 +148,32 @@
    {
     "key": "momentum",
     "name": "Momentum",
-    "score": 25.505493375472714,
+    "score": 65.1796471004935,
     "weight": 0.15,
     "nominal_weight": 0.15,
     "components": {
-     "rsi_weekly": 42.69090017941028,
-     "rsi_monthly": -0.2726168304336381,
+     "rsi_weekly": 89.1360771639446,
+     "rsi_monthly": 29.245002005316824,
      "divergence": 0.0
     },
-    "text": "Weekly RSI is 34 and monthly RSI 50. At cycle tops weekly RSI has been 56–90 (2013, 2017, 2021, 2025). The monthly MACD histogram is negative and weakening (shown for information, not scored). Layer score +26 favours buying; at 15% weight it adds +4 to the total score.",
+    "text": "Weekly RSI is 26 and monthly RSI 43. Weekly RSI is oversold. At cycle tops weekly RSI has been 56–90 (2013, 2017, 2021, 2025). The monthly MACD histogram is negative and strengthening (shown for information, not scored). Layer score +65 favours buying; at 15% weight it adds +10 to the total score.",
     "metrics": [
      {
       "key": "rsi",
       "label": "Weekly RSI",
-      "value": "34",
+      "value": "26",
       "info": "rsi"
      },
      {
       "key": "rsi",
       "label": "Monthly RSI",
-      "value": "50",
+      "value": "43",
       "info": "rsi"
      },
      {
       "key": "macd",
       "label": "Monthly MACD histogram",
-      "value": "-2,806",
+      "value": "-3,448",
       "info": "macd"
      },
      {
@@ -187,24 +187,24 @@
    {
     "key": "sentiment",
     "name": "Sentiment",
-    "score": 87.14285714285714,
+    "score": 100.0,
     "weight": 0.1,
     "nominal_weight": 0.1,
     "components": {
-     "fng": 87.14285714285714
+     "fng": 100.0
     },
-    "text": "Fear & Greed is 11 (extreme fear), 4-week average 20 (extreme fear). Sustained fear has historically been close to cycle bottoms. Layer score +87 favours buying; at 10% weight it adds +9 to the total score.",
+    "text": "Fear & Greed is 8 (extreme fear), 4-week average 14 (extreme fear). Sustained fear has historically been close to cycle bottoms. Layer score +100 favours buying; at 10% weight it adds +10 to the total score.",
     "metrics": [
      {
       "key": "fng",
       "label": "Fear & Greed",
-      "value": "11 (extreme fear)",
+      "value": "8 (extreme fear)",
       "info": "fng"
      },
      {
       "key": "fng",
       "label": "4-week average",
-      "value": "20",
+      "value": "14",
       "info": "fng"
      }
     ]
@@ -212,14 +212,14 @@
    {
     "key": "macro",
     "name": "Macro",
-    "score": -33.44611591046531,
+    "score": -30.69306730040222,
     "weight": 0.1,
     "nominal_weight": 0.1,
     "components": {
      "m2": 13.435713082240452,
-     "dollar": -46.88182899270576
+     "dollar": -44.128780382642674
     },
-    "text": "US M2 money supply is growing 5.8% year on year (October 2026), and growth is accelerating (0.5 pp over 3 months). The broad dollar index has strengthened 4.7% over 13 weeks. Liquidity conditions are tightening. Layer score −33 favours selling; at 10% weight it adds −3 to the total score.",
+    "text": "US M2 money supply is growing 5.8% year on year (October 2026), and growth is accelerating (0.5 pp over 3 months). The broad dollar index has strengthened 4.4% over 13 weeks. Liquidity conditions are tightening. Layer score −31 favours selling; at 10% weight it adds −3 to the total score.",
     "metrics": [
      {
       "key": "m2",
@@ -236,7 +236,7 @@
      {
       "key": "dollar",
       "label": "Dollar index (13 wk)",
-      "value": "+4.7%",
+      "value": "+4.4%",
       "info": "dollar"
      }
     ]
@@ -247,94 +247,80 @@
     "id": "buy1",
     "name": "Buy 1",
     "kind": "buy",
-    "price": 88840.0785351336,
-    "low": 86174.87617907958,
-    "high": 91505.2808911876,
+    "price": 88992.03134124712,
+    "low": 86322.2704010097,
+    "high": 91661.79228148454,
     "basis": "200-week SMA × 1.30",
-    "distance_pct": 91.63832619716383
+    "distance_pct": 87.52977847851922
    },
    {
     "id": "buy2",
     "name": "Buy 2",
     "kind": "buy",
-    "price": 68338.52195010276,
-    "low": 66288.36629159968,
-    "high": 70388.67760860584,
+    "price": 68455.40872403624,
+    "low": 66401.74646231515,
+    "high": 70509.07098575734,
     "basis": "200-week SMA",
-    "distance_pct": 47.4140970747414
+    "distance_pct": 44.25367575270709
    },
    {
     "id": "buy3",
     "name": "Buy 3",
     "kind": "buy",
-    "price": 52965.308738248874,
-    "low": 51376.34947610141,
-    "high": 54554.26800039634,
+    "price": 51760.226343848,
+    "low": 50207.419553532556,
+    "high": 53313.033134163445,
     "basis": "Realized price",
-    "distance_pct": 14.252297842126914
+    "distance_pct": 9.072504964395666
    },
    {
     "id": "sell1",
     "name": "Sell 1",
     "kind": "sell",
-    "price": 155738.27708797052,
-    "low": 151066.1287753314,
-    "high": 160410.42540060965,
+    "price": 153870.3886112991,
+    "low": 149254.27695296012,
+    "high": 158486.50026963808,
     "basis": "MVRV Z = 3.55 (base 5 × 0.71)",
-    "distance_pct": 235.94547909101416
+    "distance_pct": 224.2456594796976
    },
    {
     "id": "sell2",
     "name": "Sell 2",
     "kind": "sell",
-    "price": 176292.87075791485,
-    "low": 171004.0846351774,
-    "high": 181581.6568806523,
+    "price": 174292.42106478935,
+    "low": 169063.64843284566,
+    "high": 179521.19369673304,
     "basis": "MVRV Z = 4.26 (base 6 × 0.71)",
-    "distance_pct": 280.28411534079163
+    "distance_pct": 267.28029038275804
    },
    {
     "id": "sell3",
     "name": "Sell 3",
     "kind": "sell",
-    "price": 196847.46442785914,
-    "low": 190942.04049502336,
-    "high": 202752.88836069492,
+    "price": 194714.45351827954,
+    "low": 188873.01991273114,
+    "high": 200555.88712382794,
     "basis": "MVRV Z = 4.97 (base 7 × 0.71)",
-    "distance_pct": 324.622751590569
+    "distance_pct": 310.31492128581834
    },
    {
     "id": "pi",
     "name": "Pi Cycle line",
     "kind": "sell",
-    "price": 148280.93936831877,
-    "low": 143832.5111872692,
-    "high": 152729.36754936833,
+    "price": 146879.9371840656,
+    "low": 142473.53906854364,
+    "high": 151286.33529958758,
     "basis": "2 × 350-day SMA",
-    "distance_pct": 219.85913898365075
+    "distance_pct": 209.51492698762618
    }
   ]
  },
- "summary": "Total score +20. Buy zone. Valuation is very low but the trend has not turned yet. Accumulate in steps and wait for the trend to confirm. Main drivers: valuation & cycle (MVRV Z 0.2, 200W multiple 0.87) favours buying and trend (downtrend confirmed) favours selling. Watch for two consecutive weekly closes above the support band ($73,513).",
+ "summary": "Total score +29. Buy zone. Valuation is very low but the trend has not turned yet. Accumulate in steps and wait for the trend to confirm. Main drivers: valuation & cycle (MVRV Z -0.2, 200W multiple 0.68) favours buying and trend (downtrend confirmed) favours selling. Watch for two consecutive weekly closes above the support band ($72,597).",
  "changes": [
-  "Phase changed: Early bull → Bottom / accumulation.",
-  "Sentiment layer score moved +65 → +87."
+  "The weekly close fell below Buy 3 ($51,760).",
+  "Momentum layer score moved +26 → +65."
  ],
- "preview": {
-  "week_start": "2026-11-30",
-  "data_through": "2026-12-05",
-  "close": 42835.4427263764,
-  "total": 30.336139898273725,
-  "phase": 1,
-  "phase_name": "Bottom / accumulation",
-  "layers": {
-   "valuation": 86.14965830723544,
-   "trend": -87.23646725959696,
-   "momentum": 71.69800080212673,
-   "sentiment": 100.0,
-   "macro": -30.69306730040222
-  }
- },
+ "preview": null,
  "fib": {
   "low": 15758.2912819988,
   "high": 124824.453666861,
@@ -373,7 +359,7 @@
  },
  "halving": {
   "last": "2024-04-20",
-  "days_since": 959,
+  "days_since": 960,
   "next_estimate": "2028-04-19",
   "next_is_estimate": true,
   "cycles": [
