@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-09T02:47:23Z",
- "data_as_of": "2026-12-08T00:00:00Z",
+ "generated_at": "2026-12-09T19:04:12Z",
+ "data_as_of": "2026-12-09T00:00:00Z",
  "stale_hours": 48,
  "sources": {
   "coinmetrics": {
    "ok": true,
-   "last_success": "2026-12-09T02:47:21Z",
+   "last_success": "2026-12-09T19:04:09Z",
    "last_date": "2026-12-08",
    "error": null
   },
   "ohlc_daily": {
    "ok": true,
-   "last_success": "2026-12-09T02:47:21Z",
+   "last_success": "2026-12-09T19:04:09Z",
    "last_date": "2026-12-09",
    "error": null
   },
   "fng": {
    "ok": true,
-   "last_success": "2026-12-09T02:47:21Z",
+   "last_success": "2026-12-09T19:04:09Z",
    "last_date": "2026-12-09",
    "error": null
   },
   "m2": {
    "ok": true,
-   "last_success": "2026-12-09T02:47:21Z",
+   "last_success": "2026-12-09T19:04:09Z",
    "last_date": "2026-10-01",
    "error": null
   },
   "dollar": {
    "ok": true,
-   "last_success": "2026-12-09T02:47:21Z",
+   "last_success": "2026-12-09T19:04:09Z",
    "last_date": "2026-12-04",
    "error": null
   }
  },
  "price_now": {
-  "price": 47135.65,
+  "price": 50323.62,
   "date": "2026-12-09",
   "source": "Bitstamp"
  },
@@ -251,7 +251,7 @@
     "low": 86322.2704010097,
     "high": 91661.79228148454,
     "basis": "200-week SMA × 1.30",
-    "distance_pct": 88.79983906289
+    "distance_pct": 76.83948678820623
    },
    {
     "id": "buy2",
@@ -261,7 +261,7 @@
     "low": 66401.74646231515,
     "high": 70509.07098575734,
     "basis": "200-week SMA",
-    "distance_pct": 45.23064543299231
+    "distance_pct": 36.03037445246633
    },
    {
     "id": "buy3",
@@ -271,7 +271,7 @@
     "low": 50207.419553532556,
     "high": 53313.033134163445,
     "basis": "Realized price",
-    "distance_pct": 9.811207321524162
+    "distance_pct": 2.854735696374777
    },
    {
     "id": "sell1",
@@ -281,7 +281,7 @@
     "low": 149254.27695296012,
     "high": 158486.50026963808,
     "basis": "MVRV Z = 3.55 (base 5 × 0.71)",
-    "distance_pct": 226.44163942005488
+    "distance_pct": 205.76176477626032
    },
    {
     "id": "sell2",
@@ -291,7 +291,7 @@
     "low": 169063.64843284566,
     "high": 179521.19369673304,
     "basis": "MVRV Z = 4.26 (base 6 × 0.71)",
-    "distance_pct": 269.7677258397611
+    "distance_pct": 246.34317059223747
    },
    {
     "id": "sell3",
@@ -301,7 +301,7 @@
     "low": 188873.01991273114,
     "high": 200555.88712382794,
     "basis": "MVRV Z = 4.97 (base 7 × 0.71)",
-    "distance_pct": 313.0938122594672
+    "distance_pct": 286.92457640821453
    },
    {
     "id": "pi",
@@ -311,7 +311,7 @@
     "low": 142473.53906854364,
     "high": 151286.33529958758,
     "basis": "2 × 350-day SMA",
-    "distance_pct": 211.6111418513707
+    "distance_pct": 191.87076999640644
    }
   ]
  },
@@ -322,17 +322,17 @@
  ],
  "preview": {
   "week_start": "2026-12-07",
-  "data_through": "2026-12-07",
-  "close": 47682.1211546406,
-  "total": 26.544556530832143,
+  "data_through": "2026-12-08",
+  "close": 47362.3272697195,
+  "total": 26.65418996501921,
   "phase": 1,
   "phase_name": "Bottom / accumulation",
   "layers": {
-   "valuation": 85.10674857606013,
-   "trend": -89.7999700169436,
-   "momentum": 56.472619217741716,
+   "valuation": 84.40300234035193,
+   "trend": -89.86821105027886,
+   "momentum": 58.49989408298139,
    "sentiment": 100.0,
-   "macro": -35.19043278017264
+   "macro": -34.14942320999059
   }
  },
  "fib": {
@@ -373,7 +373,7 @@
  },
  "halving": {
   "last": "2024-04-20",
-  "days_since": 961,
+  "days_since": 962,
   "next_estimate": "2028-04-19",
   "next_is_estimate": true,
   "cycles": [
