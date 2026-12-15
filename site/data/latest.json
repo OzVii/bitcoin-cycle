@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-14T22:52:38Z",
- "data_as_of": "2026-12-14T00:00:00Z",
+ "generated_at": "2026-12-15T13:22:23Z",
+ "data_as_of": "2026-12-15T00:00:00Z",
  "stale_hours": 48,
  "sources": {
   "coinmetrics": {
    "ok": true,
-   "last_success": "2026-12-14T22:52:35Z",
-   "last_date": "2026-12-13",
+   "last_success": "2026-12-15T13:22:20Z",
+   "last_date": "2026-12-14",
    "error": null
   },
   "ohlc_daily": {
    "ok": true,
-   "last_success": "2026-12-14T22:52:35Z",
-   "last_date": "2026-12-14",
+   "last_success": "2026-12-15T13:22:20Z",
+   "last_date": "2026-12-15",
    "error": null
   },
   "fng": {
    "ok": true,
-   "last_success": "2026-12-14T22:52:35Z",
-   "last_date": "2026-12-14",
+   "last_success": "2026-12-15T13:22:20Z",
+   "last_date": "2026-12-15",
    "error": null
   },
   "m2": {
    "ok": true,
-   "last_success": "2026-12-14T22:52:35Z",
+   "last_success": "2026-12-15T13:22:20Z",
    "last_date": "2026-10-01",
    "error": null
   },
   "dollar": {
    "ok": true,
-   "last_success": "2026-12-14T22:52:35Z",
+   "last_success": "2026-12-15T13:22:20Z",
    "last_date": "2026-12-11",
    "error": null
   }
  },
  "price_now": {
-  "price": 45341.87,
-  "date": "2026-12-14",
+  "price": 45812.98,
+  "date": "2026-12-15",
   "source": "Bitstamp"
  },
  "signal": {
@@ -251,7 +251,7 @@
     "low": 86485.5063767241,
     "high": 91835.12532786168,
     "basis": "200-week SMA × 1.30",
-    "distance_pct": 96.64013824814212
+    "distance_pct": 94.61802277933651
    },
    {
     "id": "buy2",
@@ -261,7 +261,7 @@
     "low": 66527.31259748008,
     "high": 70642.40409835512,
     "basis": "200-week SMA",
-    "distance_pct": 51.26164480626316
+    "distance_pct": 49.706171368720376
    },
    {
     "id": "buy3",
@@ -271,7 +271,7 @@
     "low": 49325.1148646411,
     "high": 52376.1528975055,
     "basis": "Realized price",
-    "distance_pct": 12.149397193087319
+    "distance_pct": 10.996127911943931
    },
    {
     "id": "sell1",
@@ -281,7 +281,7 @@
     "low": 147757.58891377077,
     "high": 156897.2335888494,
     "basis": "MVRV Z = 3.55 (base 5 × 0.71)",
-    "distance_pct": 235.95308541820194
+    "distance_pct": 232.49836891490156
    },
    {
     "id": "sell2",
@@ -291,7 +291,7 @@
     "low": 167444.08372359673,
     "high": 177801.44972711816,
     "basis": "MVRV Z = 4.26 (base 6 × 0.71)",
-    "distance_pct": 280.7138230632249
+    "distance_pct": 276.7988171154931
    },
    {
     "id": "sell3",
@@ -301,7 +301,7 @@
     "low": 187130.57853342264,
     "high": 198705.66586538692,
     "basis": "MVRV Z = 4.97 (base 7 × 0.71)",
-    "distance_pct": 325.47456070824774
+    "distance_pct": 321.09926531608454
    },
    {
     "id": "pi",
@@ -311,13 +311,27 @@
     "low": 140927.90396993895,
     "high": 149645.09390622386,
     "basis": "2 × 350-day SMA",
-    "distance_pct": 220.42458535142327
+    "distance_pct": 217.12955354155392
    }
   ]
  },
  "summary": "Total score +24. Buy zone. Valuation is very low but the trend has not turned yet. Accumulate in steps and wait for the trend to confirm. Main drivers: valuation & cycle (MVRV Z -0.1, 200W multiple 0.69) favours buying and trend (downtrend confirmed) favours selling. Watch for two consecutive weekly closes above the support band ($71,714).",
  "changes": [],
- "preview": null,
+ "preview": {
+  "week_start": "2026-12-14",
+  "data_through": "2026-12-14",
+  "close": 45643.5340316248,
+  "total": 25.500651019972782,
+  "phase": 1,
+  "phase_name": "Bottom / accumulation",
+  "layers": {
+   "valuation": 83.2555019457734,
+   "trend": -93.63887897197877,
+   "momentum": 61.76399117622712,
+   "sentiment": 100.0,
+   "macro": -36.564286917759546
+  }
+ },
  "fib": {
   "low": 15758.2912819988,
   "high": 124824.453666861,
@@ -356,7 +370,7 @@
  },
  "halving": {
   "last": "2024-04-20",
-  "days_since": 967,
+  "days_since": 968,
   "next_estimate": "2028-04-19",
   "next_is_estimate": true,
   "cycles": [
