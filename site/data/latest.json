@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-22T12:47:21Z",
+ "generated_at": "2026-12-22T22:13:09Z",
  "data_as_of": "2026-12-22T00:00:00Z",
  "stale_hours": 48,
  "sources": {
   "coinmetrics": {
    "ok": true,
-   "last_success": "2026-12-22T12:47:18Z",
+   "last_success": "2026-12-22T22:13:06Z",
    "last_date": "2026-12-21",
    "error": null
   },
   "ohlc_daily": {
    "ok": true,
-   "last_success": "2026-12-22T12:47:18Z",
+   "last_success": "2026-12-22T22:13:06Z",
    "last_date": "2026-12-22",
    "error": null
   },
   "fng": {
    "ok": true,
-   "last_success": "2026-12-22T12:47:18Z",
+   "last_success": "2026-12-22T22:13:06Z",
    "last_date": "2026-12-22",
    "error": null
   },
   "m2": {
    "ok": true,
-   "last_success": "2026-12-22T12:47:18Z",
-   "last_date": "2026-10-01",
+   "last_success": "2026-12-22T22:13:06Z",
+   "last_date": "2026-11-01",
    "error": null
   },
   "dollar": {
    "ok": true,
-   "last_success": "2026-12-22T12:47:18Z",
+   "last_success": "2026-12-22T22:13:06Z",
    "last_date": "2026-12-18",
    "error": null
   }
  },
  "price_now": {
-  "price": 45211.09,
+  "price": 48429.38,
   "date": "2026-12-22",
   "source": "Bitstamp"
  },
@@ -44,7 +44,7 @@
   "week_end": "2026-12-20",
   "close_date": "2026-12-20",
   "close": 46324.2614836236,
-  "total": 25.632151083975675,
+  "total": 25.62428584473755,
   "phase": 1,
   "phase_name": "Bottom / accumulation",
   "phase_candidate": 1,
@@ -212,11 +212,11 @@
    {
     "key": "macro",
     "name": "Macro",
-    "score": -36.564286917759546,
+    "score": -36.6429393101408,
     "weight": 0.1,
     "nominal_weight": 0.1,
     "components": {
-     "m2": 13.435713082240452,
+     "m2": 13.357060689859201,
      "dollar": -50.0
     },
     "text": "US M2 money supply is growing 5.8% year on year (October 2026), and growth is accelerating (0.5 pp over 3 months). The broad dollar index has strengthened 5.9% over 13 weeks. Liquidity conditions are tightening. Layer score −37 favours selling; at 10% weight it adds −4 to the total score.",
@@ -251,7 +251,7 @@
     "low": 86623.94696863233,
     "high": 91982.12925535186,
     "basis": "200-week SMA × 1.30",
-    "distance_pct": 97.52462971362137
+    "distance_pct": 84.39847487618486
    },
    {
     "id": "buy2",
@@ -261,7 +261,7 @@
     "low": 66633.80536048641,
     "high": 70755.48404257835,
     "basis": "200-week SMA",
-    "distance_pct": 51.94202285663183
+    "distance_pct": 41.84498067398836
    },
    {
     "id": "buy3",
@@ -271,7 +271,7 @@
     "low": 48308.88822113078,
     "high": 51297.06687398424,
     "basis": "Realized price",
-    "distance_pct": 10.156551296501615
+    "distance_pct": 2.8362897636878825
    },
    {
     "id": "sell1",
@@ -281,7 +281,7 @@
     "low": 146133.2071515812,
     "high": 155172.37460425633,
     "basis": "MVRV Z = 3.55 (base 5 × 0.71)",
-    "distance_pct": 233.22087761635206
+    "distance_pct": 211.07726524254238
    },
    {
     "id": "sell2",
@@ -291,7 +291,7 @@
     "low": 165698.0709376713,
     "high": 175947.43615031074,
     "basis": "MVRV Z = 4.26 (base 6 × 0.71)",
-    "distance_pct": 277.8337428803221
+    "distance_pct": 252.7254603383133
    },
    {
     "id": "sell3",
@@ -301,7 +301,7 @@
     "low": 185262.93472376134,
     "high": 196722.49769636517,
     "basis": "MVRV Z = 4.97 (base 7 × 0.71)",
-    "distance_pct": 322.4466081442922
+    "distance_pct": 294.3736554340842
    },
    {
     "id": "pi",
@@ -311,7 +311,7 @@
     "low": 139233.19871838286,
     "high": 147845.5615257055,
     "basis": "2 × 350-day SMA",
-    "distance_pct": 217.48710354482537
+    "distance_pct": 196.3890516914406
    }
   ]
  },
@@ -321,7 +321,7 @@
   "week_start": "2026-12-21",
   "data_through": "2026-12-21",
   "close": 44962.1815489714,
-  "total": 26.536670476865034,
+  "total": 26.52880523762691,
   "phase": 1,
   "phase_name": "Bottom / accumulation",
   "layers": {
@@ -329,7 +329,7 @@
    "trend": -97.5066949745741,
    "momentum": 63.670212733248,
    "sentiment": 100.0,
-   "macro": -36.564286917759546
+   "macro": -36.6429393101408
   }
  },
  "fib": {
