@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-24T12:35:07Z",
+ "generated_at": "2026-12-24T22:04:25Z",
  "data_as_of": "2026-12-24T00:00:00Z",
  "stale_hours": 48,
  "sources": {
   "coinmetrics": {
    "ok": true,
-   "last_success": "2026-12-24T12:35:05Z",
+   "last_success": "2026-12-24T22:04:22Z",
    "last_date": "2026-12-23",
    "error": null
   },
   "ohlc_daily": {
    "ok": true,
-   "last_success": "2026-12-24T12:35:05Z",
+   "last_success": "2026-12-24T22:04:22Z",
    "last_date": "2026-12-24",
    "error": null
   },
   "fng": {
    "ok": true,
-   "last_success": "2026-12-24T12:35:05Z",
+   "last_success": "2026-12-24T22:04:22Z",
    "last_date": "2026-12-24",
    "error": null
   },
   "m2": {
    "ok": true,
-   "last_success": "2026-12-24T12:35:05Z",
+   "last_success": "2026-12-24T22:04:22Z",
    "last_date": "2026-11-01",
    "error": null
   },
   "dollar": {
    "ok": true,
-   "last_success": "2026-12-24T12:35:05Z",
+   "last_success": "2026-12-24T22:04:22Z",
    "last_date": "2026-12-18",
    "error": null
   }
  },
  "price_now": {
-  "price": 48360.41,
+  "price": 48556.46,
   "date": "2026-12-24",
   "source": "Bitstamp"
  },
@@ -251,7 +251,7 @@
     "low": 86623.94696863233,
     "high": 91982.12925535186,
     "basis": "200-week SMA × 1.30",
-    "distance_pct": 84.66145781640829
+    "distance_pct": 83.91587465806217
    },
    {
     "id": "buy2",
@@ -261,7 +261,7 @@
     "low": 66633.80536048641,
     "high": 70755.48404257835,
     "basis": "200-week SMA",
-    "distance_pct": 42.04727524339098
+    "distance_pct": 41.47374973697091
    },
    {
     "id": "buy3",
@@ -271,7 +271,7 @@
     "low": 48308.88822113078,
     "high": 51297.06687398424,
     "basis": "Realized price",
-    "distance_pct": 2.9829514422179404
+    "distance_pct": 2.5671507922066628
    },
    {
     "id": "sell1",
@@ -281,7 +281,7 @@
     "low": 146133.2071515812,
     "high": 155172.37460425633,
     "basis": "MVRV Z = 3.55 (base 5 × 0.71)",
-    "distance_pct": 211.5209132385742
+    "distance_pct": 210.26312642626496
    },
    {
     "id": "sell2",
@@ -291,7 +291,7 @@
     "low": 165698.0709376713,
     "high": 175947.43615031074,
     "basis": "MVRV Z = 4.26 (base 6 × 0.71)",
-    "distance_pct": 253.2285055978454
+    "distance_pct": 251.8023215530766
    },
    {
     "id": "sell3",
@@ -301,7 +301,7 @@
     "low": 185262.93472376134,
     "high": 196722.49769636517,
     "basis": "MVRV Z = 4.97 (base 7 × 0.71)",
-    "distance_pct": 294.93609795711666
+    "distance_pct": 293.34151667988823
    },
    {
     "id": "pi",
@@ -311,7 +311,7 @@
     "low": 139233.19871838286,
     "high": 147845.5615257055,
     "basis": "2 × 350-day SMA",
-    "distance_pct": 196.81175184834902
+    "distance_pct": 195.6133542726224
    }
   ]
  },
