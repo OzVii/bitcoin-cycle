@@ -1,36 +1,36 @@
 {
   "coinmetrics": {
-    "checked_at": "2027-01-01T22:49:28Z",
+    "checked_at": "2027-01-02T12:22:12Z",
     "ok": true,
-    "last_success": "2027-01-01T22:49:28Z",
+    "last_success": "2027-01-02T12:22:12Z",
     "error": null,
-    "rows": 6209,
-    "added": 0,
-    "last_date": "2026-12-31"
+    "rows": 6210,
+    "added": 1,
+    "last_date": "2027-01-01"
   },
   "ohlc_daily": {
-    "checked_at": "2027-01-01T22:49:28Z",
+    "checked_at": "2027-01-02T12:22:12Z",
     "ok": true,
-    "last_success": "2027-01-01T22:49:28Z",
+    "last_success": "2027-01-02T12:22:12Z",
     "error": null,
-    "rows": 5616,
-    "added": 0,
-    "last_date": "2027-01-01",
+    "rows": 5617,
+    "added": 1,
+    "last_date": "2027-01-02",
     "via": "bitstamp"
   },
   "fng": {
-    "checked_at": "2027-01-01T22:49:28Z",
+    "checked_at": "2027-01-02T12:22:12Z",
     "ok": true,
-    "last_success": "2027-01-01T22:49:28Z",
+    "last_success": "2027-01-02T12:22:12Z",
     "error": null,
-    "rows": 3253,
-    "added": 0,
-    "last_date": "2027-01-01"
+    "rows": 3254,
+    "added": 1,
+    "last_date": "2027-01-02"
   },
   "m2": {
-    "checked_at": "2027-01-01T22:49:28Z",
+    "checked_at": "2027-01-02T12:22:12Z",
     "ok": true,
-    "last_success": "2027-01-01T22:49:28Z",
+    "last_success": "2027-01-02T12:22:12Z",
     "error": null,
     "rows": 815,
     "added": 0,
@@ -38,9 +38,9 @@
     "via": "api"
   },
   "dollar": {
-    "checked_at": "2027-01-01T22:49:28Z",
+    "checked_at": "2027-01-02T12:22:12Z",
     "ok": true,
-    "last_success": "2027-01-01T22:49:28Z",
+    "last_success": "2027-01-02T12:22:12Z",
     "error": null,
     "rows": 5259,
     "added": 0,
